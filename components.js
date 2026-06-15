@@ -58,7 +58,7 @@ function renderNavbar(activePage) {
     <nav class="navbar" id="main-nav">
       <div class="navbar-inner">
         <a href="/index.html" class="navbar-logo">
-          <img src="/assets/logo-icon.svg" alt="BC Team" width="40" height="40">
+          <img src="/assets/BC TEAM LOGO 2.jpg" alt="BC Team" width="42" height="42">
           <span>BC TEAM</span>
         </a>
         <ul class="nav-links">${linksHTML}</ul>
@@ -103,7 +103,7 @@ function renderFooter() {
       <div class="footer-grid">
         <div class="footer-brand">
           <div class="footer-logo">
-            <img src="/assets/logo-icon.svg" alt="BC Team" width="36" height="36">
+            <img src="/assets/BC TEAM LOGO 2.jpg" alt="BC Team" width="36" height="36">
             <span>BC TEAM</span>
           </div>
           <p>Helping mid-sized businesses implement, rescue, and optimize Microsoft Dynamics 365 Business Central — across Canada and the US.</p>

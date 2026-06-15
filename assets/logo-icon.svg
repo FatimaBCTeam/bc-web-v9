@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" role="img" aria-label="BC Team logo">
+  <!-- interlocking rounded links in brand colors -->
+  <g fill="none" stroke-width="7" stroke-linecap="round">
+    <!-- red link (top-left) -->
+    <rect x="10" y="10" width="26" height="26" rx="9" stroke="#EC5434"/>
+    <!-- blue link (top-right) -->
+    <rect x="28" y="10" width="26" height="26" rx="9" stroke="#05A4F4"/>
+    <!-- yellow link (bottom-left) -->
+    <rect x="10" y="28" width="26" height="26" rx="9" stroke="#FCBC3C"/>
+    <!-- green link (bottom-right) -->
+    <rect x="28" y="28" width="26" height="26" rx="9" stroke="#44BC34"/>
+  </g>
+</svg>
